@@ -1,0 +1,6 @@
+﻿model,qwen:macro_f1,qwen:uar,human:macro_f1,human:uar,rare-class F1 (qwen|human)
+"MLP, cross-entropy (reference)",0.082 ± 0.001,0.093 ± 0.001,0.133 ± 0.005,0.126 ± 0.004,0.003 | 0.024
+"MLP, class-weighted CE",0.115 ± 0.008,0.122 ± 0.008,0.173 ± 0.009,0.186 ± 0.013,0.021 | 0.068
+"MLP, focal loss (gamma=2)",0.116 ± 0.009,0.122 ± 0.009,0.168 ± 0.004,0.185 ± 0.005,0.020 | 0.060
+"MLP, balanced sampler",0.116 ± 0.008,0.123 ± 0.008,0.166 ± 0.007,0.176 ± 0.011,0.017 | 0.056
+"MLP, focal + balanced sampler",0.120 ± 0.007,0.125 ± 0.009,0.165 ± 0.006,0.174 ± 0.009,0.023 | 0.056

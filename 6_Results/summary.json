@@ -1,0 +1,39 @@
+{
+ "kappa_all": 0.1704702430672259,
+ "kappa_collapsed7": 0.17716924455821725,
+ "qwen_missed": [
+  "hopeful",
+  "sarcastic",
+  "contempt",
+  "excited",
+  "sympathetic",
+  "disgust"
+ ],
+ "n_clips": 49747,
+ "n_episodes": 304,
+ "best_emotion_model": "MLP, class-weighted CE [A]",
+ "best_single_model": "MLP, class-weighted CE [A]",
+ "best_genre_model": "MLP | XLM-R mean",
+ "app_model_seed0_test": {
+  "macro_f1": 0.18508168021570268,
+  "uar": 0.2033024133835036,
+  "acc": 0.47161008536827476
+ },
+ "perm_omnibus_p": {
+  "human": 0.003996003996003996,
+  "qwen": 0.001998001998001998
+ },
+ "ae_mse": 0.43561941385269165,
+ "pca_mse": 0.5680474042892456,
+ "genre_classes": [
+  "Business",
+  "Crime",
+  "Health",
+  "Information Technology",
+  "Politics",
+  "Religious",
+  "Showbiz",
+  "Social Cultural issues",
+  "Sports"
+ ]
+}

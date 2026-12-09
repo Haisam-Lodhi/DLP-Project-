@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+transformers
+sentence-transformers
+gensim        # optional (Word2Vec encoder); installed automatically on Colab
+nbformat
+nbconvert
+ipykernel

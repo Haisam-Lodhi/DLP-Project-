@@ -1,0 +1,5 @@
+﻿model,qwen-trained,human-trained
+single-clip MLP,0.374 ± 0.019,0.342 ± 0.009
+context ±0,0.367 ± 0.014,0.344 ± 0.013
+context ±2,0.367 ± 0.011,0.348 ± 0.013
+context ±4,0.363 ± 0.012,0.357 ± 0.010

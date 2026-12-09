@@ -1,0 +1,16 @@
+﻿model,level,human-genre macro-F1,UAR,Qwen-genre
+LogReg | XLM-R mean,clip,0.420 ± 0.010,0.411 ± 0.011,n/a
+LogReg | XLM-R mean,episode (majority vote),0.570 ± 0.064,0.575 ± 0.058,n/a
+LogReg | XLM-R mean,episode (mean prob.),0.566 ± 0.078,0.566 ± 0.076,n/a
+MLP | XLM-R mean,clip,0.420 ± 0.017,0.460 ± 0.009,n/a
+MLP | XLM-R mean,episode (majority vote),0.619 ± 0.030,0.634 ± 0.062,n/a
+MLP | XLM-R mean,episode (mean prob.),0.632 ± 0.038,0.642 ± 0.065,n/a
+MLP | MiniLM mean,clip,0.340 ± 0.060,0.386 ± 0.083,n/a
+MLP | MiniLM mean,episode (majority vote),0.453 ± 0.128,0.502 ± 0.142,n/a
+MLP | MiniLM mean,episode (mean prob.),0.457 ± 0.110,0.510 ± 0.132,n/a
+MLP | XLM-R CLS (ablation),clip,0.419 ± 0.022,0.471 ± 0.025,n/a
+MLP | XLM-R CLS (ablation),episode (majority vote),0.619 ± 0.032,0.665 ± 0.071,n/a
+MLP | XLM-R CLS (ablation),episode (mean prob.),0.621 ± 0.028,0.672 ± 0.061,n/a
+MLP | XLM-R+MiniLM (ablation),clip,0.325 ± 0.085,0.364 ± 0.069,n/a
+MLP | XLM-R+MiniLM (ablation),episode (majority vote),0.418 ± 0.142,0.456 ± 0.112,n/a
+MLP | XLM-R+MiniLM (ablation),episode (mean prob.),0.429 ± 0.131,0.470 ± 0.097,n/a
