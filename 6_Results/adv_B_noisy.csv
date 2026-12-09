@@ -1,0 +1,4 @@
+﻿model,qwen:macro_f1,qwen:uar,human:macro_f1,human:uar
+"MLP on Qwen labels, plain CE (7 classes)",0.082 ± 0.001,0.093 ± 0.001,,
+"MLP on Qwen labels, forward-corrected (12 classes)",0.131 ± 0.009,0.143 ± 0.007,,
+"MLP on human labels, CE (upper reference)",,,0.133 ± 0.005,0.126 ± 0.004

@@ -1,0 +1,3 @@
+﻿model,qwen:macro_f1,qwen:uar,human:macro_f1,human:uar
+MLP | 7-class (Qwen labels | human labels collapsed to 7),0.137 ± 0.003,0.157 ± 0.002,0.210 ± 0.004,0.200 ± 0.003
+"MLP | 12-class human labels, predictions collapsed to 7",,,0.201 ± 0.010,0.195 ± 0.007
